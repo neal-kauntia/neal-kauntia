@@ -2,7 +2,7 @@
 
 **Undergraduate at IIT Kharagpur** · **Machine Learning, Deep Learning & Computer Vision**
 
-I am a B.Tech student at **IIT Kharagpur** (CGPA: 9.28/10) building at the intersection of **probabilistic machine learning, statistical modeling, and computer vision**. I enjoy going under the hood of algorithms—whether that means coding vision transforms from scratch in NumPy or modeling continuous-time stochastic states for real-world decision systems.
+I am a B.Tech student at **IIT Kharagpur** (CGPA: 9.4/10) building at the intersection of **probabilistic machine learning, statistical modeling, and computer vision**. I enjoy going under the hood of algorithms—whether that means coding vision transforms from scratch in NumPy or modeling continuous-time stochastic states for real-world decision systems.
 
 ---
 
