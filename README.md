@@ -44,7 +44,7 @@ I am a B.Tech student at **IIT Kharagpur** (CGPA: 9.4/10) building at the inters
 
 ### 🏆 Highlights & Competitive Programming
 - 🏅 **Finalist (Top 10)** — Open IIT Data Analytics Competition 2026 (CreditNirvana Problem Statement)
-- 🎓 **Academic Excellence** — 9.28/10 CGPA at IIT Kharagpur | JEE Main AIR 3241 & JEE Advanced AIR 7697
+- 🎓 **Academic Excellence** — 9.4/10 CGPA at IIT Kharagpur | JEE Main AIR 3241 & JEE Advanced AIR 7697
 - ⚡ **Algorithmic Problem Solving** — Active on [Codeforces](https://codeforces.com/profile/Neon_Aluminium) (Rating: 1191) and [LeetCode](https://leetcode.com/u/neal_kauntia/) (180+ problems solved in C++)
 
 ---
